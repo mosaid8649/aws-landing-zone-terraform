@@ -32,7 +32,7 @@ jobs:
       - uses: actions/checkout@v6
       - uses: aws-actions/configure-aws-credentials@e3dd6a429d7300a6a4c196c26e071d42e0343502
         with:
-          role-to-assume: arn:aws:iam::322885741032:role/Github_apply_prod
+          role-to-assume: arn:aws:iam::322885741032:role/github_apply_prod
           aws-region: eu-west-2
       - uses: hashicorp/setup-terraform@v3
       - run: terraform init
