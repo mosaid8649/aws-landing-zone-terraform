@@ -4,7 +4,11 @@
 A multi-account AWS foundation built with Terraform and deployed through GitHub Actions.
 Dev and prod live in separate AWS accounts inside one AWS Organization. Every change is
 reviewed as a pull request, applied to dev automatically, and applied to prod only after
-a human approves it.
+someone approves it.
+
+<img width="1575" height="470" alt="Screenshot 2026-12-21 at 13 39 32" src="https://github.com/user-attachments/assets/dc41ea33-158e-41e4-923d-ed9982d372ed" />
+
+
 
 ## How it works
 
@@ -14,7 +18,7 @@ merge to main ──► apply to DEV (automatic)
                      └──► manual approval ("prod" environment) ──► apply to PROD
 ```
 
-![Approval gate](docs/approval-gate.png)
+
 
 ## Reusable networking module
 
